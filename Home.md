@@ -1,5 +1,3 @@
-Welcome to the tinafanti.github.io wiki!
-
 # tinafanti.github.io
 
 ## ASU FALL 2020 - TWC 421 Web Authoring By Design: Final Project
