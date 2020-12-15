@@ -1,5 +1,3 @@
-# tinafanti.github.io
-
 ## ASU FALL 2020 - TWC 421 Web Authoring By Design: Final Project
 *This project is for educational purposes only.*
 
@@ -14,3 +12,4 @@ Design a basic website for your persona. I designed a website for **The Real Wor
   - Demonstrate mastery of the course material in regard to effective design and specifically in regard to web design, as well as general layout, color, white space, typography, graphics, etc.
 - Present all information on a live site.
 
+# tinafanti.github.io
